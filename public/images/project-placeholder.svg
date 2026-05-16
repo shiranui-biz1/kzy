@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#CDCDC0"/>
+  <rect x="300" y="150" width="200" height="150" rx="10" fill="none" stroke="#B38867" stroke-width="2"/>
+  <circle cx="350" cy="190" r="15" fill="none" stroke="#DDBC95" stroke-width="2"/>
+  <polyline points="300,280 370,220 430,250 500,190" fill="none" stroke="#B38867" stroke-width="2"/>
+  <text x="400" y="350" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#626D71">Project Preview</text>
+</svg>
