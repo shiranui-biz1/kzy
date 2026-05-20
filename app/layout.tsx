@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
+import PageTransition from "@/components/PageTransition";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -35,7 +36,9 @@ export default function RootLayout({
       <head>
         <meta name="theme-color" content="#CDCDC0" />
       </head>
-      <body className="min-h-screen antialiased">{children}</body>
+      <body className="min-h-screen antialiased">
+        <PageTransition>{children}</PageTransition>
+      </body>
     </html>
   );
 }

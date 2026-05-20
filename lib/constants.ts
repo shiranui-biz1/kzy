@@ -1,20 +1,7 @@
 export const NAV_LINKS = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Works", href: "#works" },
-  { label: "Blog", href: "#blog" },
-  { label: "Contact", href: "#contact" },
-] as const;
-
-export const SKILLS = [
-  { name: "TypeScript", level: 90, category: "Language" },
-  { name: "React", level: 88, category: "Frontend" },
-  { name: "Next.js", level: 85, category: "Frontend" },
-  { name: "Node.js", level: 80, category: "Backend" },
-  { name: "Three.js", level: 70, category: "Creative" },
-  { name: "Figma", level: 75, category: "Design" },
-  { name: "Python", level: 72, category: "Language" },
-  { name: "Docker", level: 68, category: "DevOps" },
+  { label: "About", href: "/about" },
+  { label: "Works", href: "/works" },
+  { label: "Blog", href: "/blog" },
 ] as const;
 
 export const PROJECTS = [

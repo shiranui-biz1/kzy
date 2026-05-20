@@ -9,6 +9,7 @@ interface MagneticButtonProps {
   onClick?: () => void;
   href?: string;
   strength?: number;
+  wrapOnly?: boolean;
 }
 
 export default function MagneticButton({
@@ -17,6 +18,7 @@ export default function MagneticButton({
   onClick,
   href,
   strength = 0.3,
+  wrapOnly = false,
 }: MagneticButtonProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [position, setPosition] = useState({ x: 0, y: 0 });
@@ -32,6 +34,21 @@ export default function MagneticButton({
   const handleMouseLeave = () => {
     setPosition({ x: 0, y: 0 });
   };
+
+  if (wrapOnly) {
+    return (
+      <motion.div
+        ref={ref}
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
+        animate={{ x: position.x, y: position.y }}
+        transition={{ type: "spring", stiffness: 150, damping: 15, mass: 0.1 }}
+        className={className}
+      >
+        {children}
+      </motion.div>
+    );
+  }
 
   const Component = href ? "a" : "button";
 
